@@ -1,6 +1,8 @@
 ## Overview
 Develop an application to connect and control the STM32F429 disco board from the Raspberry Pi 3B+ board using a custom SPI driver for communication with the STM32F429 disco board.
 
+![block-diagram](https://github.com/cu-ecen-aeld/final-project-pravinraghul/blob/master/docs/block-diagram.png)
+
 ## Target Build System
 Buildroot will be used as the target build system for simplicity.
 
