@@ -7,20 +7,22 @@ Develop an application to connect and control the STM32F429 disco board from the
 Buildroot will be used as the target build system for simplicity.
 
 ## Hardware Platform
+I've planned to use target hardware as.,
 - [Raspberry Pi 3 Model B+](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
-- [STM32F429 Discovery kit](https://www.st.com/en/evaluation-tools/32f429idiscovery.html)
 
 ## Open Source Projects Used
-TBD: 
+I've planned to use,
+- MicroPython: This is used to develop software for STM32 discovery board.
 
 ## Previously Discussed Content
-TBD:
+- Buildroot
+- Socket application
 
 ## New Content
 TBD:
 
 ## Shared Material
-TBD:
+- Wifi Configuration for the Raspberry PI 3B+ Board: [Wifi Configuration](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
 
 ## Source Code Organization
 TBD:
