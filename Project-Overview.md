@@ -16,7 +16,7 @@ I've planned to use target hardware as.,
 
 ## Open Source Projects Used
 I've planned to use,
-- MicroPython: This is used to develop software for (STM32/ESP32) development board.
+- MicroPython: This is used to develop test software for (STM32/ESP32) development board as DUT.
 
 ## Previously Discussed Content
 - Buildroot
