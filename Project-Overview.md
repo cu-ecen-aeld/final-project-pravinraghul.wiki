@@ -7,6 +7,9 @@ Main motivation is to test the board specific components like GPIO pins, led, bu
 ## Block Diagram
 ![block-diagram](https://github.com/cu-ecen-aeld/final-project-pravinraghul/blob/master/docs/block-diagram.png)
 
+## GPIO-BIT Protocol design
+[docs.md](https://github.com/pravinraghul/ECEN-5713-Project/blob/master/gpiobit-driver/docs.md)
+
 ## Target Build System
 Buildroot will be used as the target build system for simplicity.
 
