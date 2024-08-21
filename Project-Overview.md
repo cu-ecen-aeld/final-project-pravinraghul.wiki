@@ -34,7 +34,9 @@ I've planned to use,
 - Python application for Raspberry PI 3B+ Board: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Adding-python-packages-to-Buildroot
 
 ## Source Code Organization
-[Project Link Page](https://github.com/cu-ecen-aeld/final-project-pravinraghul)
+[Buildroot Project](https://github.com/cu-ecen-aeld/final-project-pravinraghul)
+[GPIO-Bit Device Drivers](https://github.com/pravinraghul/ECEN-5713-Project/tree/master/gpiobit-driver)
+[Python Application](https://github.com/pravinraghul/ECEN-5713-Project/blob/master/rpi/app.py)
 
 ## Schedule Page
 [Project Schedule Page](https://github.com/users/pravinraghul/projects/4/views/1)
