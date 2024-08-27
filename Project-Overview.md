@@ -9,7 +9,7 @@ However the application is simple, which is to test the board specific component
 ## Block Diagram
 ![block-diagram](https://github.com/cu-ecen-aeld/final-project-pravinraghul/blob/master/docs/block-diagram.png)
 
-## GPIO-BIT Protocol design
+## GPIO-bit driver design
 [docs.md](https://github.com/pravinraghul/ECEN-5713-Project/blob/master/gpiobit-driver/docs.md)
 
 ## Target Build System
