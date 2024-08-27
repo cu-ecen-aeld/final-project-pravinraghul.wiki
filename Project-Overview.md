@@ -2,7 +2,9 @@
 Develop an application to connect and control the development kit from the Raspberry Pi 3B+ board using a custom GPIO Bit banding method for communication with the development kit.
 
 ### Motivation
-Main motivation is to test the board specific components like GPIO pins, led, buttons & sensor etc. Focusing on the test tool development for industrial hardware's. Here we have used (STM32/ESP32) development kit as a DUT (Device Under Test).
+Main motivation is to study and develop a custom simple serial communication driver to transfer data between devices. This project involves activities like device driver development, User space python application development and integration.
+
+However the application is simple, which is to test the board specific components like GPIO pins, led, buttons & sensor etc. Focusing on the test tool development for industrial hardware's. Here we have used (STM32/ESP32) development kit as a DUT (Device Under Test).
 
 ## Block Diagram
 ![block-diagram](https://github.com/cu-ecen-aeld/final-project-pravinraghul/blob/master/docs/block-diagram.png)
