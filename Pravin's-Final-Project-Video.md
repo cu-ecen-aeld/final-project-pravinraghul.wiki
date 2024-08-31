@@ -2,7 +2,7 @@
 This page provide's an overview of pravinraghul contribution to the AESD Final Project
 
 # Video Outline
-[Here]() is the link to the video
+[Here](https://drive.google.com/file/d/1M3qd2S-JabVQOWxa8G-Z-PBuv2_Oyscr/view?usp=drive_link) is the link to the video
 
 The video demonstrates:
 
